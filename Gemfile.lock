@@ -181,7 +181,7 @@ GIT
 
 GIT
   remote: https://github.com/dipartimentofunzionepubblica/decidim-module-pua
-  revision: a773486c2e64edc4791920dc94545932fea4a06a
+  revision: 1187440796fb482c53f0d63059bdecb0bf9402c1
   branch: bump_to_0.28
   specs:
     decidim-pua (0.28.6)
