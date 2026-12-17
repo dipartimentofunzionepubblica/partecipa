@@ -52,7 +52,7 @@ it:
         user:
           attributes:
             nickname:
-              format: Il nickname deve essere minuscolo e non contenere spazi
+              format: Il nickname può contenere soltanto lettere minuscole, numeri, trattini (-) e trattini bassi (_), senza spazi.
     models:
       decidim/attachment_created_event: Allegato
       decidim/component_published_event: Componente attivo
@@ -615,7 +615,7 @@ it:
           email_already_exists: Un altro account sta utilizzando lo stesso indirizzo email.
         new:
           complete_profile: Completa il profilo
-          nickname_help: Il tuo alias in %{organization} può contenere solo lettere, numeri, '-' e '_'.
+          nickname_help: Il tuo alias in %{organization}. Può contenere soltanto lettere minuscole, numeri, trattini (-) e trattini bassi (_), senza spazi.
           sign_up: Completa il tuo profilo
           subtitle: Compila il modulo per completare la registrazione
           username_help: Nome pubblico che appare suoi tuoi post. Con l'obiettivo di garantire l'anonimato, può essere qualsiasi nome.
@@ -927,7 +927,7 @@ it:
         email_help: Email della tua organizzazione, associazione, collettivo, gruppo, ecc.
         fill_in_for_verification: 'Compila questi campi se vuoi che il tuo gruppo sia verificato:'
         name_help: Nome della tua organizzazione, associazione, collettivo, gruppo, ecc.
-        nickname_help: Nome utente della propria organizzazione, associazione, collettivo, gruppo, ecc. Non utilizzare spazi né accenti.
+        nickname_help: Nome utente della propria organizzazione, associazione, collettivo, gruppo, ecc. Può contenere soltanto lettere minuscole, numeri, trattini (-) e trattini bassi (_), senza spazi né accenti.
         phone_help: Non usare trattini né spazi.
       join:
         error: Si è verificato un problema ad unirsi al gruppo.
@@ -1557,7 +1557,7 @@ it:
     invitations:
       edit:
         header: Completa la creazione del tuo account
-        nickname_help: Il tuo nickname in %{organization}. Può contenere solo lettere, numeri, '-' e '_'.
+        nickname_help: Il tuo nickname in %{organization}. Può contenere soltanto lettere minuscole, numeri, trattini (-) e trattini bassi (_), senza spazi.
         submit_button: Salva
         subtitle: Se accetti l'invito, imposta il tuo nickname e password.
       invitation_removed: Il tuo invito è stato rimosso.
